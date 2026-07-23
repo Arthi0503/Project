@@ -1,4 +1,4 @@
-# 🏦 Bank Management System
+# Bank Management System
 
 ## About the Project
 
